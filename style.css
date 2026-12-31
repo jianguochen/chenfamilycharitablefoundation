@@ -39,3 +39,14 @@ footer{border-top:3px solid var(--gold);padding:28px 20px;text-align:center;colo
 .photo{margin:0 auto 24px;max-width:760px}
 .photo img{display:block;width:100%;height:auto;border-radius:14px;border:3px solid var(--gold)}
 .photo figcaption{margin-top:8px;color:var(--muted);font-size:.95rem;text-align:center}
+/* Consistent size for all event videos */
+figure.photo.video video {
+  width: 100%;
+  max-width: 720px;      /* Adjust to match your page layout width */
+  aspect-ratio: 16 / 9;  /* Forces identical height-to-width ratio */
+  object-fit: cover;     /* Fills the box cleanly (use 'contain' if you don't want any cropping) */
+  background: #000;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
